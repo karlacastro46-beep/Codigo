@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f3eb" />
+    <meta
+      name="description"
+      content="Café Pausa: café de especialidad para disfrutar sin apuro. Descubrí nuestros granos, blends y accesorios."
+    />
+    <title>Café Pausa — Un buen café, y todo lo demás puede esperar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>Un ratito para vos, envío gratis desde $45.000</span>
+      <span class="announcement-sparkle" aria-hidden="true">✳</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="Café Pausa, inicio">
+        <span class="brand-mark" aria-hidden="true">cp.</span>
+        <span class="brand-name">café pausa</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#productos">Tienda</a>
+        <a href="#nuestra-pausa">Nuestra pausa</a>
+        <a href="#suscripcion">Suscripción</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" type="button" aria-label="Buscar productos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+        </button>
+        <button class="cart-button" type="button" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 9H6"></path><circle cx="10" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg>
+          <span>Carrito</span><span class="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Café de especialidad, sin apuro</p>
+          <h1 id="hero-title">Un buen café,<br />y todo lo demás<br /><em>puede esperar.</em></h1>
+          <p class="hero-description">Tostamos en pequeños lotes, elegimos cada origen con cariño y te lo llevamos para que tu pausa sea realmente tuya.</p>
+          <a class="button button-dark" href="#productos">Encontrá tu próximo café <span aria-hidden="true">↗</span></a>
+          <div class="hero-note">
+            <div class="note-avatars" aria-hidden="true"><span>☕</span><span>✿</span><span>◡</span></div>
+            <p><strong>4.9/5</strong> de quienes ya se tomaron una pausa</p>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image"></div>
+          <div class="hero-sticker" aria-label="Tostado con calma">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><defs><path id="circlePath" d="M50,50 m-35,0 a35,35 0 1,1 70,0 a35,35 0 1,1 -70,0"></path></defs><text><textPath href="#circlePath">TOSTADO CON CALMA · DESDE 2020 · </textPath></text></svg>
+            <span aria-hidden="true">✳</span>
+          </div>
+          <div class="image-caption"><span class="caption-dot"></span> Un momento que es solo tuyo</div>
+        </div>
+        <div class="hero-scribble" aria-hidden="true">hecho para<br />bajar un cambio <span>↘</span></div>
+      </section>
+
+      <section class="promise-strip" aria-label="Lo que nos hace diferentes">
+        <div><span class="promise-icon">✳</span><span>Orígenes que cuentan historias</span></div>
+        <div><span class="promise-icon">⌁</span><span>Tostado fresco, cada semana</span></div>
+        <div><span class="promise-icon">♡</span><span>Pequeños lotes, mucho cariño</span></div>
+      </section>
+
+      <section class="shop-section" id="productos">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Una pausa empieza acá</p>
+            <h2>¿Qué te gustaría <em>tomar hoy?</em></h2>
+          </div>
+          <a class="text-link" href="#productos">Ver todo <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="shop-controls">
+          <div class="category-tabs" role="group" aria-label="Filtrar por categoría">
+            <button class="category-tab active" type="button" data-category="todos">Todo</button>
+            <button class="category-tab" type="button" data-category="cafe">Café en grano</button>
+            <button class="category-tab" type="button" data-category="molido">Café molido</button>
+            <button class="category-tab" type="button" data-category="accesorios">Accesorios</button>
+          </div>
+          <label class="search-field" hidden>
+            <span class="visually-hidden">Buscar en la tienda</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input type="search" placeholder="Buscá tu pausa..." />
+          </label>
+        </div>
+        <div class="product-grid" aria-live="polite"></div>
+        <p class="empty-state" hidden>No encontramos productos con esa búsqueda. Probá con otra palabra.</p>
+      </section>
+
+      <section class="story-section" id="nuestra-pausa">
+        <div class="story-photo" role="img" aria-label="Preparación artesanal de café de especialidad"></div>
+        <div class="story-copy">
+          <p class="eyebrow">No es solo café</p>
+          <h2>Creemos en hacerle<br />un lugar a <em>lo simple.</em></h2>
+          <p>En Café Pausa nos gusta el café, sí. Pero más nos gusta lo que pasa alrededor: una charla sin mirar el reloj, ese primer sorbo de la mañana, regalarte cinco minutos.</p>
+          <a class="text-link" href="#suscripcion">Conocé nuestra historia <span aria-hidden="true">↗</span></a>
+          <span class="story-flower" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="subscription-section" id="suscripcion">
+        <div class="subscription-stamp" aria-hidden="true">✳</div>
+        <div>
+          <p class="eyebrow">Una pausa en tu puerta</p>
+          <h2>Tu café favorito,<br /><em>sin tener que acordarte.</em></h2>
+          <p class="subscription-description">Elegí tu café, recibilo cada mes y ahorrá un 10%. Sin compromisos: pausás o cancelás cuando quieras.</p>
+          <a class="button button-light" href="#productos">Descubrir la suscripción <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="subscription-art" aria-hidden="true">
+          <div class="subscription-bag">café<br /><strong>pausa</strong><span>un ratito para vos</span><i>✳</i></div>
+          <div class="subscription-bean bean-one"></div><div class="subscription-bean bean-two"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="brand footer-brand" href="#"><span class="brand-mark">cp.</span><span class="brand-name">café pausa</span></a>
+        <p>Un ratito para vos.<br />Un buen café para acompañarlo.</p>
+        <div class="footer-links"><a href="#productos">La tienda</a><a href="#nuestra-pausa">Nuestra historia</a><a href="mailto:hola@cafepausa.com.ar">Escribinos</a></div>
+        <a class="instagram-link" href="https://instagram.com" target="_blank" rel="noreferrer">Instagram ↗</a>
+      </div>
+      <div class="footer-bottom"><span>© 2026 Café Pausa. Hecho con calma en Buenos Aires.</span><span>Envíos a todo el país · Hecho para disfrutar</span></div>
+    </footer>
+
+    <div class="cart-overlay" hidden></div>
+    <aside class="cart-drawer" aria-label="Tu carrito" aria-hidden="true">
+      <div class="cart-header"><div><p class="eyebrow">Tu próxima pausa</p><h2>Tu carrito <span class="drawer-count">(0)</span></h2></div><button class="close-cart icon-button" type="button" aria-label="Cerrar carrito">×</button></div>
+      <div class="cart-items"></div>
+      <div class="cart-empty"><span aria-hidden="true">☕</span><p>Todavía no hay pausas por acá.</p><button class="continue-shopping text-link" type="button">Volver a la tienda ↗</button></div>
+      <div class="cart-footer" hidden>
+        <p class="shipping-note"></p>
+        <div class="subtotal"><span>Subtotal</span><strong></strong></div>
+        <p class="tax-note">Impuestos incluidos. Envío calculado al finalizar.</p>
+        <button class="button button-dark checkout-button" type="button">Continuar compra <span aria-hidden="true">↗</span></button>
+      </div>
+    </aside>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
